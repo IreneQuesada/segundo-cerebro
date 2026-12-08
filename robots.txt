@@ -1,0 +1,6 @@
+# Solo la portada y la política de privacidad son para indexar
+User-agent: *
+Allow: /$
+Allow: /index.html
+Allow: /privacidad.html
+Disallow: /
