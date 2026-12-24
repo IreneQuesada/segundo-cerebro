@@ -1,0 +1,29 @@
+{
+  "id": "finanzas",
+  "nombre": "FinLock",
+  "contrato": 1,
+  "color": "#303E68",
+  "ruta": "../finlock/",
+  "secciones": [
+    {
+      "nombre": "Cuentas",
+      "ruta": "#cuentas"
+    },
+    {
+      "nombre": "Presupuesto",
+      "ruta": "#presupuesto"
+    },
+    {
+      "nombre": "Informes",
+      "ruta": "#informes"
+    },
+    {
+      "nombre": "Agenda",
+      "ruta": "#agenda"
+    }
+  ],
+  "scopes": [
+    "drive.file"
+  ],
+  "archivo": ".enc"
+}

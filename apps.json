@@ -1,0 +1,7 @@
+{
+  "contrato": 1,
+  "apps": [
+    { "id": "deporte", "ruta": "yogamom/" },
+    { "id": "finanzas", "ruta": "finlock/" }
+  ]
+}

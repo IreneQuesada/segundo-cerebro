@@ -1,0 +1,30 @@
+{
+  "id": "deporte",
+  "nombre": "yogamom",
+  "contrato": 1,
+  "color": "#3F51B5",
+  "ruta": "../yogamom/",
+  "secciones": [
+    {
+      "nombre": "Calendario",
+      "ruta": "#calendario"
+    },
+    {
+      "nombre": "Semana",
+      "ruta": "#semana"
+    },
+    {
+      "nombre": "Estadísticas",
+      "ruta": "#estadisticas"
+    },
+    {
+      "nombre": "Ajustes",
+      "ruta": "#ajustes"
+    }
+  ],
+  "scopes": [
+    "drive.file",
+    "calendar.app.created"
+  ],
+  "archivo": ".ygm"
+}
